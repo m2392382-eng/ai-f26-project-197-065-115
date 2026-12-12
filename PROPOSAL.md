@@ -13,9 +13,9 @@ AI Chatbot for Students
 | 197 | Sadia Bibi | sb1922220-ai |
 ## Idea
 
-**One sentence:** [What does your agent do?]
+**One sentence:** Our AI Chatbot for Students helps students understand difficult topics, answer educational questions, and improve their learning through AI-powered assistance.
 
-**Who uses it and why:** [Who has this problem, and what is painful about it today? Two or three sentences.]
+**Who uses it and why:** Students use this chatbot when they have difficulty understanding lessons, solving problems, or finding clear explanations. Sometimes students cannot get immediate help from teachers or spend a lot of time searching for answers online. Our chatbot provides quick, simple, and helpful explanations to support their studies.
 
 ## Agent Design
 
