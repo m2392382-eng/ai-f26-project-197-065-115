@@ -61,31 +61,31 @@ flowchart TD
 
 **How to run it:** After cloning the repository, run these commands:
 
-```bash
-pip install -r requirements.txt
-streamlit run main.py
-```
 
 ## Constraints Check
 
-- [ ] Runs from a Python script on a local computer
-- [ ] Does not use n8n, Zapier, GitHub Actions or a hosting service
-- [ ] Setup steps will be in the README and `requirements.txt` is included
-- [ ] No API keys are committed (`.env` is in `.gitignore`, `.env.example` is included)
-- [ ] Can be shown working in about five minutes
+- [x] Runs from a Python script on a local computer.
+- [x] Does not use n8n, Zapier, GitHub Actions or a hosting service.
+- [x] Setup instructions will be provided in the README and `requirements.txt` will be included.
+- [x] No API keys will be committed (`.env` is in `.gitignore` and `.env.example` is included).
+- [x] Can be demonstrated working in about five minutes.
+
 
 ## Plan
 
 | Milestone | Goal                                              | Owner    |
 | --------- | ------------------------------------------------- | -------- |
-| 1         | [Smallest version that runs end to end]           | [Name]   |
-| 2         | [Main feature]                                    | [Name]   |
-| 3         | [Second feature or polish]                        | [Name]   |
-| 4         | [README, testing on a fresh clone, demo practice] | Everyone |
+| 1         | Build a basic chatbot that accepts student questions and generates AI responses. | Member 1 |
+| 2         | Connect the OpenRouter API and generate clear explanations for academic questions. | Member 2 |
+| 3         | Add study material search and practice quiz generation with answer evaluation. | Member 3 |
+| 4         | Complete README, requirements.txt, testing on a fresh clone and demo practice. | Everyone |
 
 ## Risks
 
 | What could go wrong                     | What we will do about it                      |
 | --------------------------------------- | --------------------------------------------- |
-| [e.g. the website changes or blocks us] | [e.g. save sample pages locally to demo from] |
-| [e.g. we run out of time]               | [e.g. we will cut feature X first]            |
+| API connection may fail or the API may be unavailable. | Handle errors properly and prepare sample questions and responses for testing. |
+| AI may generate incorrect or confusing answers. | Test different questions and remind students to verify important information. |
+| We may run out of time to complete all features. | Build the basic chatbot first and reduce extra features if necessary. |
+| API costs or usage limits may become a problem. | Use a free or low-cost API option and limit unnecessary requests. |
+| API keys may accidentally be exposed. | Store API keys in `.env`, add `.env` to `.gitignore` and include `.env.example`. |
