@@ -48,82 +48,23 @@ flowchart TD
     N --> O
 ```
 
+
+
 ## Tools and Libraries
 
-| Need              | What we will use                        |
-| ----------------- | --------------------------------------- |
-| [Getting data]    | [e.g. requests, BeautifulSoup]          |
-| [Processing]      | [e.g. Pandas, NumPy]                    |
-| [Decision making] | [e.g. rules, a local model, OpenRouter] |
-| [Output]          | [e.g. terminal, a file, Pygame window]  |
+| Need              | What we will use                                      |
+| ----------------- | ----------------------------------------------------- |
+| Getting data      | Student questions and study materials provided by the user |
+| Processing       | Python, JSON and text processing                      |
+| Decision making  | AI model through OpenRouter API to understand questions and generate answers |
+| Output            | Streamlit interface to display answers, explanations and practice quizzes |
 
-**How to run it:** [The exact commands someone would type after cloning, for example `pip install -r requirements.txt` then `python main.py`.]
+**How to run it:** After cloning the repository, run these commands:
 
-## Constraints Check
-
-- [ ] Runs from a Python script on a local computer
-- [ ] Does not use n8n, Zapier, GitHub Actions or a hosting service
-- [ ] Setup steps will be in the README and `requirements.txt` is included
-- [ ] No API keys are committed (`.env` is in `.gitignore`, `.env.example` is included)
-- [ ] Can be shown working in about five minutes
-
-## Plan
-
-| Milestone | Goal                                              | Owner    |
-| --------- | ------------------------------------------------- | -------- |
-| 1         | [Smallest version that runs end to end]           | [Name]   |
-| 2         | [Main feature]                                    | [Name]   |
-| 3         | [Second feature or polish]                        | [Name]   |
-| 4         | [README, testing on a fresh clone, demo practice] | Everyone |
-
-## Risks
-
-| What could go wrong                     | What we will do about it                      |
-| --------------------------------------- | --------------------------------------------- |
-| [e.g. the website changes or blocks us] | [e.g. save sample pages locally to demo from] |
-| [e.g. we run out of time]               | [e.g. we will cut feature X first]            |
-
-flowchart TD
-    A([Student opens chatbot]) --> B[Student enters a question]
-    B --> C[Receive and analyse question]
-    C --> D[Identify subject and topic]
-    D --> E[Search study materials]
-    E --> F{Enough relevant information?}
-
-    F -->|Yes| G[Generate clear answer]
-    F -->|No| H[Ask student to clarify]
-    H --> B
-
-    G --> I{Does student want a quiz?}
-    I -->|Yes| J[Generate practice quiz]
-    J --> K[Student submits answers]
-    K --> L[Evaluate answers and give feedback]
-    L --> M[Display results]
-
-    I -->|No| N[Display explanation]
-    M --> O([End])
-    N --> O
-
-```mermaid
-flowchart TD
-    A["User starts the agent"] --> B["Perceive: fetch data from website / API / files"]
-    B --> C{"Decide: condition or rule?"}
-    C -- "Yes" --> D["Act: take action A"]
-    C -- "No" --> E["Act: take action B"]
-    D --> F["Show / save result"]
-    E --> F
+```bash
+pip install -r requirements.txt
+streamlit run main.py
 ```
-
-## Tools and Libraries
-
-| Need              | What we will use                        |
-| ----------------- | --------------------------------------- |
-| [Getting data]    | [e.g. requests, BeautifulSoup]          |
-| [Processing]      | [e.g. Pandas, NumPy]                    |
-| [Decision making] | [e.g. rules, a local model, OpenRouter] |
-| [Output]          | [e.g. terminal, a file, Pygame window]  |
-
-**How to run it:** [The exact commands someone would type after cloning, for example `pip install -r requirements.txt` then `python main.py`.]
 
 ## Constraints Check
 
