@@ -30,8 +30,6 @@ AI Chatbot for Students
 <!-- Replace this starter with your own flowchart (steps and decisions). One clear flowchart is enough. -->
 
 ```mermaid
-### Diagram
-
 <img width="1910" height="2108" alt="image" src="https://github.com/user-attachments/assets/c589af42-e8a6-4295-8a9b-4bd9daab5eb7" />
 
 
