@@ -30,6 +30,11 @@ AI Chatbot for Students
 <!-- Replace this starter with your own flowchart (steps and decisions). One clear flowchart is enough. -->
 
 ```mermaid
+### Diagram
+
+<!-- Replace this starter with your own flowchart (steps and decisions). One clear flowchart is enough. -->
+
+```mermaid
 flowchart TD
     A["User starts the agent"] --> B["Perceive: fetch data from website / API / files"]
     B --> C{"Decide: condition or rule?"}
