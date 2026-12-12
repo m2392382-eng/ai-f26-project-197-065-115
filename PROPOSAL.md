@@ -27,11 +27,37 @@ AI Chatbot for Students
 
 ### Diagram
 
-<!-- Replace this starter with your own flowchart (steps and decisions). One clear flowchart is enough. -->
+
+flowchart TD
+    A([Student opens chatbot]) --> B[Student enters a question]
+    B --> C[Receive and analyse question]
+    C --> D[Identify subject and topic]
+    D --> E[Search study materials]
+    E --> F{Enough relevant information?}
+
+    F -->|Yes| G[Generate clear answer]
+    F -->|No| H[Ask student to clarify]
+    H --> B
+
+    G --> I{Does student want a quiz?}
+    I -->|Yes| J[Generate practice quiz]
+    J --> K[Student submits answers]
+    K --> L[Evaluate answers and give feedback]
+    L --> M[Display results]
+
+    I -->|No| N[Display explanation]
+    M --> O([End])
+    N --> O
 
 ```mermaid
-<img width="1910" height="2108" alt="image" src="https://github.com/user-attachments/assets/c589af42-e8a6-4295-8a9b-4bd9daab5eb7" />
-
+flowchart TD
+    A["User starts the agent"] --> B["Perceive: fetch data from website / API / files"]
+    B --> C{"Decide: condition or rule?"}
+    C -- "Yes" --> D["Act: take action A"]
+    C -- "No" --> E["Act: take action B"]
+    D --> F["Show / save result"]
+    E --> F
+```
 
 ## Tools and Libraries
 
