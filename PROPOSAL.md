@@ -28,35 +28,24 @@ AI Chatbot for Students
 ### Diagram
 
 
-flowchart TD
-    A([Student opens chatbot]) --> B[Student enters a question]
-    B --> C[Receive and analyse question]
-    C --> D[Identify subject and topic]
-    D --> E[Search study materials]
-    E --> F{Enough relevant information?}
-
-    F -->|Yes| G[Generate clear answer]
-    F -->|No| H[Ask student to clarify]
-    H --> B
-
-    G --> I{Does student want a quiz?}
-    I -->|Yes| J[Generate practice quiz]
-    J --> K[Student submits answers]
-    K --> L[Evaluate answers and give feedback]
-    L --> M[Display results]
-
-    I -->|No| N[Display explanation]
-    M --> O([End])
-    N --> O
-
 ```mermaid
 flowchart TD
-    A["User starts the agent"] --> B["Perceive: fetch data from website / API / files"]
-    B --> C{"Decide: condition or rule?"}
-    C -- "Yes" --> D["Act: take action A"]
-    C -- "No" --> E["Act: take action B"]
-    D --> F["Show / save result"]
-    E --> F
+    A["Student opens AI Chatbot"] --> B["Student enters a question"]
+    B --> C["AI receives and analyses question"]
+    C --> D["Identify subject and topic"]
+    D --> E["Search study materials"]
+    E --> F{"Enough information available?"}
+    F -->|Yes| G["Generate clear answer"]
+    F -->|No| H["Ask student to clarify"]
+    H --> B
+    G --> I{"Student wants a quiz?"}
+    I -->|Yes| J["Generate practice quiz"]
+    J --> K["Student submits answers"]
+    K --> L["Evaluate answers and give feedback"]
+    L --> M["Display quiz results"]
+    I -->|No| N["Display explanation"]
+    M --> O["End"]
+    N --> O
 ```
 
 ## Tools and Libraries
